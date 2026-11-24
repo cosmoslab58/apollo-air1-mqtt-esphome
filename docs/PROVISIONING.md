@@ -269,7 +269,7 @@ not the published one — do not retune this threshold against what InfluxDB sho
 
 Its blind spot is deliberate and worth knowing: it runs *inside* automation, so
 it cannot report automation itself being down. That needs an external check
-(selfcheck reads automation's per-tab health status).
+(the apps monitor's content checks read automation's per-tab health status).
 
 ---
 
