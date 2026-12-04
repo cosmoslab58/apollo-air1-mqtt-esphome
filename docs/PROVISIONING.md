@@ -1,7 +1,7 @@
 # Provisioning an AIR-1 from scratch
 
 Taking a stock Apollo AIR-1 to a unit whose readings appear in InfluxDB and
-Grafana, assuming no prior knowledge of this deployment.
+the apollo-air1-dashboard app, assuming no prior knowledge of this deployment.
 
 The **device** side is documented in depth in
 [`Integrations/ESPHome/apollo-air1-mqtt-README.md`](../Integrations/ESPHome/apollo-air1-mqtt-README.md)
@@ -282,7 +282,7 @@ No code changes, no cloned tabs:
 2. `mqtt_topic: <their-account>/<their-device>` in their unit's substitutions,
    then flash.
 3. Publish their retained `config/home` (§5).
-4. Point their Grafana dashboard at `tenant == "<their id>"`.
+4. Pick their home (tenant `<their id>`) in the apollo-air1-dashboard app.
 
 ---
 
